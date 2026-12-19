@@ -1,6 +1,6 @@
 {
   "mode": "github_scheduled_best_effort",
-  "last_run": "2026-12-19T08:29:24.419118+00:00",
+  "last_run": "2026-12-19T17:08:37.459654+00:00",
   "daily_review": {
     "generated": "2026-12-19T08:29:24.419051+00:00",
     "mode": "observation_only",
@@ -17,7 +17,7 @@
     "profit_claimed": false
   },
   "weekly_summary": {
-    "generated": "2026-12-13T04:31:41.043966+00:00",
+    "generated": "2026-12-19T17:08:37.459582+00:00",
     "mode": "observation_only",
     "strategies": [],
     "notes": [
